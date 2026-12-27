@@ -26,6 +26,7 @@ A curated list of awesome implementations, tools, resources for SemVer specifica
 
 ## Tools
 
+- [VersionDude npm Semver Range Checker](https://versiondude.net/semver-range-checker): Check which npm package versions match a semver range, using registry data or a pasted version list.
 - [semantic-release/semantic-release](https://github.com/semantic-release/semantic-release): Fully automated version management and package publishing
 
 ## Contributing
